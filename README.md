@@ -50,13 +50,16 @@ The analysis included 4,288 adults aged 20 and over. Adults below the poverty li
 ### Self-rated health
 - **31.5%** of adults below the poverty line reported fair or poor health, compared with only **7.8%** of higher-income adults (about four times higher).
 - The share fell steadily at each income level, and the gap held in **every age group**: 20 to 39 (20.5% vs 5.0%), 40 to 59 (43.7% vs 7.8%) and 60+ (44.2% vs 10.6%).
+
 ![Health measures by poverty group](health_by_poverty.png)
+
 ![Self-rated health by poverty group](self_rated_health.png)
 
 ### Diabetes
 - Diabetes was lowest among higher-income adults (8.8%).
 - Within age groups, the gap became clearer: among adults aged 40 to 59, **18.0%** of those below the poverty line had diabetes, compared with **6.8%** of higher-income adults. Among adults 60+, it was 32.9% vs 19.9%.
 - This pattern was hidden in the overall numbers because the poorest group is younger on average.
+
 ![Health measures by age band](health_by_age_band.png)
 
 ### Obesity and BMI
@@ -65,6 +68,7 @@ The analysis included 4,288 adults aged 20 and over. Adults below the poverty li
 
 ### Central Limit Theorem Demonstration
 Blood pressure readings were right-skewed, but when **10,000 random samples of 50 people** were drawn, the sample averages formed a normal bell shape centred on the true average (118.00 vs 117.98 mmHg). This demonstrates the central limit theorem in practice.
+
 ![Sampling distribution of mean blood pressure](sampling_distribution.png)
 
 ## Conclusion:
